@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# build
+build/
+dist/
+*.egg-info/
+
+# env
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# system
+.DS_Store
+Thumbs.db
+
+# logs
+logs/
+*.log
+
+# tests
+.ipynb_checkpoints/

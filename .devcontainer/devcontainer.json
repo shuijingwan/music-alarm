@@ -1,0 +1,28 @@
+{
+  "name": "Python Music Alarm Dev Container",
+
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "python",
+  "workspaceFolder": "/app",
+
+  "shutdownAction": "stopCompose",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-azuretools.vscode-docker",
+        "eamodio.gitlens"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "sh",
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      }
+    }
+  },
+
+  "remoteUser": "root",
+
+  "postCreateCommand": "apk update && apk add git && pip install --upgrade pip"
+}
